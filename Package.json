@@ -1,0 +1,17 @@
+{
+  "name": "revit-ifc-analyzer",
+  "version": "1.0.0",
+  "description": "專門針對 Revit 2024 IFC 檔案的建築資料分析工具",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Single file HTML - no build needed'"
+  },
+  "dependencies": {
+    "web-ifc": "^0.0.59",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": ["IFC", "BIM", "Revit", "建築分析", "Excel"],
+  "author": "建築資料分析專家",
+  "license": "MIT"
+}
